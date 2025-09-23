@@ -11,7 +11,7 @@ Mapbox 기본 3D 건물 레이어(mapbox-3d-buildings)의 원본 데이터에는
 
 2. **높이 기반 추정**: 가장 현실적인 대안으로, 건물 높이(height)를 기반으로 층수를 추정하는 방법 <br> 일반적으로 한 층의 높이를 3~4미터로 가정하고, Math.floor(height / 3.5)와 같이 계산하여 층수를 얻을 수 있음
 
-```
+```html
 
 <!doctype html>
 <html lang="ko">
